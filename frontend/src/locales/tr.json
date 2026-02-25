@@ -1,0 +1,20 @@
+{
+    "dashboard": {
+        "title": "LudoGuard AI — Dijital Kalkan",
+        "risk_level": "Risk Seviyesi",
+        "status": "Sistem Durumu",
+        "active": "Aktif",
+        "emergency": "ACIL DURUM PROTOKOLÜ",
+        "sim_behavior": "Senaryo Simülatörü",
+        "agg_gambling": "Agresif Kumar",
+        "night_p2p": "Gece P2P Transferleri",
+        "normal": "Normal Duruma Dön",
+        "risk_score": "Risk Puanı",
+        "warning": "Uyarı! Yüksek dürtüsellik tespit edildi. İşlem erişimi kısıtlanmıştır."
+    },
+    "metrics": {
+        "velocity": "İşlem Hızı",
+        "erosion": "Finansal Erozyon",
+        "sentiment": "Duygusal Gerilim"
+    }
+}

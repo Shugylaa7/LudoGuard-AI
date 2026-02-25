@@ -1,0 +1,20 @@
+{
+    "dashboard": {
+        "title": "LudoGuard AI - Digital Shield",
+        "risk_level": "Risk Level",
+        "status": "System Status",
+        "active": "Active",
+        "emergency": "EMERGENCY PROTOCOL",
+        "sim_behavior": "Scenario Simulator",
+        "agg_gambling": "Aggressive Gambling",
+        "night_p2p": "Night P2P Spree",
+        "normal": "Reset to Normal",
+        "risk_score": "Risk Score",
+        "warning": "Warning! High impulsivity detected. Transaction access is limited."
+    },
+    "metrics": {
+        "velocity": "Transaction Velocity",
+        "erosion": "Financial Erosion",
+        "sentiment": "Sentiment Stress"
+    }
+}
